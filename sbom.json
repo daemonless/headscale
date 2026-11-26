@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-15T09:08:59Z",
+  "generated": "2026-11-26T22:53:32Z",
   "image": "headscale",
   "tags": {
     "latest": {
-      "app_version": "0.29.7",
+      "app_version": "0.29.8",
       "arch": "amd64",
-      "generated": "2026-11-15T09:07:56Z",
+      "generated": "2026-11-26T22:53:06Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -565,7 +565,7 @@
           {
             "name": "github.com/juanfont/headscale",
             "purl": "",
-            "version": "v0.29.7"
+            "version": "v0.29.8"
           },
           {
             "name": "github.com/kamstrup/intmap",
