@@ -18,14 +18,8 @@ An open source, self-hosted implementation of the Tailscale control server.
 | **Source** | [https://github.com/juanfont/headscale](https://github.com/juanfont/headscale) |
 | **Website** | [https://headscale.net/](https://headscale.net/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | Built from the official upstream FreeBSD release binary. | Most users — recommended. |
-| `pkg` | Installed from the FreeBSD quarterly package repository. | Alternative build. |
-| `pkg-latest` | Installed from the FreeBSD latest package repository. | Alternative build. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -112,6 +106,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **Headscale** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install headscale
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -157,6 +159,13 @@ Open `http://<server>:8080` from another machine (the server's own browser can't
 |------|----------|-------------|
 | `8080` | TCP | Control server (HTTP) |
 | `3478` | UDP | Embedded DERP STUN (UDP) |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | Built from the official upstream FreeBSD release binary. | Most users — recommended. |
+| `pkg` | Installed from the FreeBSD quarterly package repository. | Alternative build. |
+| `pkg-latest` | Installed from the FreeBSD latest package repository. | Alternative build. |
 
 **Architectures:** amd64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
