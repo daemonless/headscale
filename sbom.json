@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-13T22:52:36Z",
+  "generated": "2026-12-22T15:27:53Z",
   "image": "headscale",
   "tags": {
     "latest": {
-      "app_version": "0.29.8",
+      "app_version": "0.29.9",
       "arch": "amd64",
-      "generated": "2026-12-11T00:04:41Z",
+      "generated": "2026-12-22T15:26:58Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -252,7 +252,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -314,7 +314,7 @@
           {
             "name": "github.com/arl/statsviz",
             "purl": "",
-            "version": "v0.8.0"
+            "version": "v0.8.2"
           },
           {
             "name": "github.com/axiomhq/hyperloglog",
@@ -339,7 +339,7 @@
           {
             "name": "github.com/chasefleming/elem-go",
             "purl": "",
-            "version": "v0.31.0"
+            "version": "v0.37.0"
           },
           {
             "name": "github.com/clipperhouse/uax29/v2",
@@ -349,7 +349,7 @@
           {
             "name": "github.com/coder/websocket",
             "purl": "",
-            "version": "v1.8.15"
+            "version": "v1.8.17"
           },
           {
             "name": "github.com/containerd/console",
@@ -359,7 +359,7 @@
           {
             "name": "github.com/coreos/go-oidc/v3",
             "purl": "",
-            "version": "v3.18.0"
+            "version": "v3.22.0"
           },
           {
             "name": "github.com/creachadair/mds",
@@ -419,7 +419,7 @@
           {
             "name": "github.com/go-chi/chi/v5",
             "purl": "",
-            "version": "v5.4.0"
+            "version": "v5.5.0"
           },
           {
             "name": "github.com/go-chi/metrics",
@@ -429,17 +429,12 @@
           {
             "name": "github.com/go-gormigrate/gormigrate/v2",
             "purl": "",
-            "version": "v2.1.6"
-          },
-          {
-            "name": "github.com/go-jose/go-jose/v3",
-            "purl": "",
-            "version": "v3.0.5"
+            "version": "v2.1.7"
           },
           {
             "name": "github.com/go-jose/go-jose/v4",
             "purl": "",
-            "version": "v4.1.4"
+            "version": "v4.1.8"
           },
           {
             "name": "github.com/go-json-experiment/json",
@@ -499,7 +494,7 @@
           {
             "name": "github.com/google/pprof",
             "purl": "",
-            "version": "v0.0.0-20260604005048-7023385849c0"
+            "version": "v0.0.0-20260802141513-ef3492d7dac3"
           },
           {
             "name": "github.com/google/uuid",
@@ -579,7 +574,7 @@
           {
             "name": "github.com/juanfont/headscale",
             "purl": "",
-            "version": "v0.29.8"
+            "version": "v0.29.9"
           },
           {
             "name": "github.com/kamstrup/intmap",
@@ -589,7 +584,7 @@
           {
             "name": "github.com/klauspost/compress",
             "purl": "",
-            "version": "v1.20.0"
+            "version": "v1.20.5"
           },
           {
             "name": "github.com/lithammer/fuzzysearch",
@@ -629,7 +624,12 @@
           {
             "name": "github.com/oauth2-proxy/mockoidc",
             "purl": "",
-            "version": "v0.0.0-20240214162133-caebfff84d25"
+            "version": "v0.0.0-20261103160011-e06ed0b7cb7f"
+          },
+          {
+            "name": "github.com/pandatix/go-abnf",
+            "purl": "",
+            "version": "v0.5.5"
           },
           {
             "name": "github.com/pelletier/go-toml/v2",
@@ -659,7 +659,7 @@
           {
             "name": "github.com/prometheus/client_golang",
             "purl": "",
-            "version": "v1.24.1"
+            "version": "v1.25.0"
           },
           {
             "name": "github.com/prometheus/client_model",
@@ -669,12 +669,12 @@
           {
             "name": "github.com/prometheus/common",
             "purl": "",
-            "version": "v0.71.0"
+            "version": "v0.74.0"
           },
           {
             "name": "github.com/prometheus/procfs",
             "purl": "",
-            "version": "v0.21.1"
+            "version": "v0.22.0"
           },
           {
             "name": "github.com/pterm/pterm",
@@ -684,7 +684,7 @@
           {
             "name": "github.com/puzpuzpuz/xsync/v4",
             "purl": "",
-            "version": "v4.5.0"
+            "version": "v4.5.2"
           },
           {
             "name": "github.com/realclientip/realclientip-go",
@@ -749,7 +749,7 @@
           {
             "name": "github.com/tailscale/hujson",
             "purl": "",
-            "version": "v0.0.0-20260727124030-b80ff77dac4f"
+            "version": "v0.0.0-20261214173757-8cf2fc3ee7af"
           },
           {
             "name": "github.com/tailscale/peercred",
@@ -764,7 +764,7 @@
           {
             "name": "github.com/tailscale/squibble",
             "purl": "",
-            "version": "v0.0.0-20260411062017-141f5d618bc4"
+            "version": "v0.0.0-20260831233316-9a4c8961e6f5"
           },
           {
             "name": "github.com/tailscale/tailsql",
@@ -779,7 +779,7 @@
           {
             "name": "github.com/tailscale/wireguard-go",
             "purl": "",
-            "version": "v0.0.0-20260928213032-417aef361226"
+            "version": "v0.0.0-20261106233718-9e0ab45c16ca"
           },
           {
             "name": "github.com/tcnksm/go-latest",
@@ -814,42 +814,42 @@
           {
             "name": "golang.org/x/crypto",
             "purl": "",
-            "version": "v0.58.0"
+            "version": "v0.62.0"
           },
           {
             "name": "golang.org/x/exp",
             "purl": "",
-            "version": "v0.0.0-20260908205506-85c1c2202aba"
+            "version": "v0.0.0-20261221221335-b60be12c2001"
           },
           {
             "name": "golang.org/x/net",
             "purl": "",
-            "version": "v0.60.0"
+            "version": "v0.65.0"
           },
           {
             "name": "golang.org/x/oauth2",
             "purl": "",
-            "version": "v0.37.0"
+            "version": "v0.38.0"
           },
           {
             "name": "golang.org/x/sync",
             "purl": "",
-            "version": "v0.24.0"
+            "version": "v0.25.0"
           },
           {
             "name": "golang.org/x/sys",
             "purl": "",
-            "version": "v0.49.0"
+            "version": "v0.51.0"
           },
           {
             "name": "golang.org/x/term",
             "purl": "",
-            "version": "v0.47.0"
+            "version": "v0.49.0"
           },
           {
             "name": "golang.org/x/text",
             "purl": "",
-            "version": "v0.43.0"
+            "version": "v0.45.0"
           },
           {
             "name": "golang.org/x/time",
@@ -884,12 +884,12 @@
           {
             "name": "gorm.io/driver/postgres",
             "purl": "",
-            "version": "v1.6.0"
+            "version": "v1.6.3"
           },
           {
             "name": "gorm.io/gorm",
             "purl": "",
-            "version": "v1.31.1"
+            "version": "v1.31.2"
           },
           {
             "name": "gvisor.dev/gvisor",
@@ -899,7 +899,7 @@
           {
             "name": "modernc.org/libc",
             "purl": "",
-            "version": "v1.72.3"
+            "version": "v1.74.4"
           },
           {
             "name": "modernc.org/mathutil",
@@ -914,17 +914,17 @@
           {
             "name": "modernc.org/sqlite",
             "purl": "",
-            "version": "v1.52.0"
+            "version": "v1.57.0"
           },
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.3"
+            "version": "v1.27.5"
           },
           {
             "name": "tailscale.com",
             "purl": "",
-            "version": "v1.104.4"
+            "version": "v1.104.7"
           }
         ],
         "java": [],
