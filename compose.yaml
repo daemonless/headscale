@@ -3,7 +3,7 @@ name: headscale
 x-daemonless:
   title: "Headscale"
   icon: ":simple-tailscale:"
-  category: "Network"
+  category: "Networking"
   description: "An open source, self-hosted implementation of the Tailscale control server."
   upstream_url: "https://github.com/juanfont/headscale"
   web_url: "https://headscale.net/"
